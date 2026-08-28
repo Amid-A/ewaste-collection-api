@@ -1,0 +1,9 @@
+# Ignore dependencies
+node_modules/
+
+# Ignore real environment variables containing sensitive passwords
+.env
+
+# Logs and temporary OS files
+*.log
+.DS_Store
